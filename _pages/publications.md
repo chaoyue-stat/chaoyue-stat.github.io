@@ -7,7 +7,7 @@ author_profile: true
 \*Corresponding Author.
 <sup>&dagger;</sup>All authors contribute equally to this work. Authors are listed alphabetically by last name.
 <sup>\#</sup>Co-first author.
-- **Y. Chao**, W. F. Liu\*. Rao-Blackwellized Optimal Subsampling with Multi-Resolution Partitioning in Large-Scale Softmax Regression[J]._**Statistics and Computing**_, 37, 11, 2027. DOI: [https://doi.org/10.1007/s11222-026-11034-0](https://doi.org/10.1007/s11222-026-11034-0).
+- **Y. Chao**, W. F. Liu\*. Rao-Blackwellized Optimal Subsampling with Multi-Resolution Partitioning in Large-Scale Softmax Regression[J]._**Statistics and Computing**_, 37:11, 2027. DOI: [https://doi.org/10.1007/s11222-026-11034-0](https://doi.org/10.1007/s11222-026-11034-0).
 - **Y. Chao**, X. C. Xia\*, and W. Zhong<sup>&dagger;</sup>. Communication-Efficient Pilot Estimation for Non-Randomly Distributed Data in Diverging Dimensions[J]. _**Journal of Computational and Graphical Statistics**_, 35(1): 155–172, 2026. DOI: [https://doi.org/10.1080/10618600.2025.2513964](https://doi.org/10.1080/10618600.2025.2513964).
 - Z. Q. Qin, **Y. Chao**<sup>\#</sup>, and X. J. Ma\*. Distributed Quadratic Interpolation Estimation for Large-Scale Quantile Regression[J]. _**Journal of Parallel and Distributed Computing**_. 210:105214, 2025.  DOI: [https://doi.org/10.1016/j.jpdc.2025.105214](https://doi.org/10.1016/j.jpdc.2025.105214).
 - Y. Z. Zhao, X. J. Ma, and **Y. Chao**\*. Spatial Lag Quantile Regression in Compositional Data[J]. _**Communications in Statistics - Simulation and Computation**_, 54(12): 5123–5138, 2025. DOI: [https://doi.org/10.1080/03610918.2024.2436011](https://doi.org/10.1080/03610918.2024.2436011).
