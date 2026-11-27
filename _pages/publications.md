@@ -31,6 +31,7 @@ Papers Under Revision and Review
 - Y. Du, **Y. Chao**\*. Moment-Free Robust Distributed Reduced-Rank Regression in High Dimensions. Submitted to  _**Journal of Multivariate Analysis**_.
 - W. F. Liu, X. K. Guan, **Y. Chao**\*. Optimal Decorrelated Score Subsampling for Large-Scale Modal Regression. Submitted to  _**Journal of Computational and Applied Mathematics**_.
 - L. Huang, **Y. Chao**<sup>\#</sup>, X. Y. Li, C. Y. Wu\*. Multi-Source Risk Assessment on Distributed Systems via Pilot Sampling-Fused Survival Modeling.
+- **Y. Chao**, W. F. Liu<sup>\#</sup>, L. Huang, X. J. Ma, L. Zhang\*. Distributed Neyman-Orthogonal Subsampling with Auxiliary Summary Statistics for Logistic Partial Linear Models. Submitted to _**Journal of Computational and Graphical Statistics**_.
 
 
 Working Papers
